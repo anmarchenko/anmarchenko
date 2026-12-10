@@ -1,7 +1,3 @@
-#career #career/profile
-
-https://github.com/anmarchenko
-
 Software maker, speaker, performance connoisseur. I like building products that customers love. I care about solving the problems that matter to them.
 
 Currently I work on Datadog Test Optimization product that makes your tests go brr 🏎️
