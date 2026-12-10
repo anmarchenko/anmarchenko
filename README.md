@@ -4,10 +4,11 @@ Currently I work on Datadog Test Optimization product that makes your tests go b
 
 ## What I created
 
-e### Ruby library for Datadog Test Optimization
+### Ruby library for Datadog Test Optimization
 [datadog-ci-rb](https://github.com/DataDog/datadog-ci-rb)
 
 It helped our customer to cut CI time from 40 minutes to 9, improve build success from <50% to 95.4%, bring flaky tests down from hundreds to almost none, and halve compute costs. For this library I created extremely low overhead [test impact analysis tool](https://github.com/DataDog/datadog-ci-rb/blob/main/ext/datadog_ci_native/datadog_cov.c) that enables selective test runner that deterministically skips irrelevant tests.
+
 ### Datadog Test Parallelization
 [Docs](https://docs.datadoghq.com/cicd/features/test_parallelization/)  | [ddtest CLI](https://github.com/DataDog/ddtest)
 
