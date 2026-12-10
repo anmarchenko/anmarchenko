@@ -29,7 +29,7 @@ That opened up more uses for AI across the team and beyond engineering. The harn
 
 ## About my work
 - [Test Better, Build Better: The Betterment Approach](https://www.youtube.com/watch?v=8uuZH-V6rbo) - how Betterment tamed their CI using Datadog Test Optimization and the client library I built
-- 🇯🇵 [mov: Faster CI and lower costs with Test Impact Analysis](https://note.com/lawrie_6strings/n/n25805ff7ebfc) - a customer's experience adopting TIA and ddtest after my RubyKaigi talk
+- 🇯🇵 [mov: Faster CI and lower costs with Test Impact Analysis](https://note.com/lawrie_6strings/n/n25805ff7ebfc) - mov reports 44% lower CI costs per run and about $890/month saved on GitHub Actions, or $441/month after Datadog fees
 - [mov's feedback on ddtest](https://github.com/DataDog/ddtest/issues/67#issuecomment-4560517662) - how ddtest and TIA halved backend-test time on pull requests
 - 🇯🇵 [Timee: Why we stopped running every test on every PR](https://tech.timee.co.jp/entry/2026/08/07/164910) - how Timee sped up feedback for its Rails API using TIA
 - 🇯🇵 [Nulab: Test Impact Analysis in the age of AI](https://cloudnativedays.jp/sessions/3297) - a customer talk at CloudNative Days Winter 2026, with [slides](https://speakerdeck.com/k6s4i53rx/getting-started-datadog-test-impact-analysis) that also point to my RubyKaigi talk
