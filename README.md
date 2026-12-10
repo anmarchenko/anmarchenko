@@ -16,7 +16,7 @@ Working with customers using Test Impact Analysis, I noticed that skipping tests
 
 Seeing customers [share their results and say thanks](https://www.linkedin.com/feed/update/urn:li:activity:7475845857163112449/) tells me this was worth building.
 
-### AI harness and verification loop
+### AI harness and verification loop for Datadog SDKs
 Using AI to write code, I found myself becoming its manual QA. So I built a robust verification loop across our SDKs, giving agents the context, specs, and tools to check their own work.
 
 That opened up more uses for AI across the team and beyond engineering. The harness now handles SDK development tasks, answers product questions, and helps customer support investigate issues through Slack. With my guidance, a colleague used it to build a new [Rust SDK](https://github.com/DataDog/dd-test-rs) from scratch in a few weeks.
